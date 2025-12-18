@@ -1,0 +1,259 @@
+<!doctype html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description"
+        content="Science Project And Research Community (SPARC) — öğrenci topluluğu. Projeler üretir, araştırır ve birlikte öğreniriz." />
+
+    <title>SPARC — Science Project And Research Community</title>
+
+    <link rel="icon" type="image/png" href="./assets/logowthletter.png" />
+    <link rel="apple-touch-icon" href="./assets/logowthletter.png" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700&display=swap"
+        rel="stylesheet" />
+
+    <link rel="stylesheet" href="./styles.css" />
+</head>
+
+<body>
+    <a class="skip-link" href="#icerik">İçeriğe atla</a>
+
+    <header class="site-header" data-header>
+        <div class="container header-inner">
+            <a class="brand" href="#anasayfa" aria-label="SPARC ana sayfa">
+                <img class="brand-logo" src="./assets/logowthletter.png" alt="SPARC logosu" width="40" height="40" />
+                <span class="brand-name">SPARC</span>
+            </a>
+
+            <button class="menu-button" type="button" aria-expanded="false" aria-controls="site-nav" data-menu-button>
+                <span class="menu-button__line" aria-hidden="true"></span>
+                <span class="menu-button__line" aria-hidden="true"></span>
+                <span class="menu-button__line" aria-hidden="true"></span>
+                <span class="sr-only">Menüyü aç/kapat</span>
+            </button>
+
+            <nav id="site-nav" class="nav" data-nav>
+                <a class="nav-link" href="#hakkimizda">Hakkımızda</a>
+                <a class="nav-link" href="#projeler">Projeler</a>
+                <a class="nav-link" href="#ekip">Ekip</a>
+                <a class="nav-link" href="#iletisim">İletişim</a>
+            </nav>
+        </div>
+    </header>
+
+    <main id="icerik">
+        <section id="anasayfa" class="hero">
+            <div class="container hero-inner">
+                <div class="hero-copy">
+                    <div class="pill" aria-label="Kulüp adı">Science Project And Research Community</div>
+                    <h1 class="hero-title">
+                        Projeler üreten,
+                        <span class="hero-title__accent">araştıran</span>
+                        ve birlikte öğrenen bir topluluk.
+                    </h1>
+                    <p class="hero-text">
+                        SPARC (Science Project And Research Community) olarak hedefimiz; fikirleri küçük, uygulanabilir
+                        adımlara bölmek ve disiplinler arası projelerle
+                        somut çıktılar üretmek.
+                    </p>
+
+                    <div class="hero-cta">
+                        <a class="button button--primary" href="#projeler">Projeleri gör</a>
+                        <a class="button button--ghost" href="#ekip">Ekiple tanış</a>
+                    </div>
+
+                    <dl class="stats" aria-label="Kulüp özet">
+                        <div class="stat">
+                            <dt class="stat-label">Odak</dt>
+                            <dd class="stat-value">Proje & Araştırma</dd>
+                        </div>
+                        <div class="stat">
+                            <dt class="stat-label">Topluluk</dt>
+                            <dd class="stat-value">Öğrenci Kulübü</dd>
+                        </div>
+                        <div class="stat">
+                            <dt class="stat-label">Ekip</dt>
+                            <dd class="stat-value">20 kişi</dd>
+                        </div>
+                    </dl>
+                </div>
+
+                <div class="hero-card" aria-label="SPARC görsel alan">
+                    <div class="hero-media" aria-hidden="true">
+                        <img class="hero-logo" src="./assets/logoletter.png" alt="SPARC logosu" loading="eager" />
+                    </div>
+                    <p class="hero-card-text">Merak + disiplin + ekip ruhu</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="hakkimizda" class="section">
+            <div class="container">
+                <h2 class="section-title">Hakkımızda</h2>
+                <p class="section-text">
+                    SPARC, proje üretmeyi ve araştırma kültürünü yaymayı hedefleyen bir öğrenci topluluğudur. Bir fikri
+                    ele alır, problem tanımını netleştirir, prototip
+                    geliştirir ve ölçülebilir sonuçlara ulaşana kadar iteratif şekilde ilerleriz.
+                </p>
+
+                <div class="cards" role="list">
+                    <article class="card" role="listitem">
+                        <h3 class="card-title">Üretim Odaklı</h3>
+                        <p class="card-text">Küçük hedefler, hızlı prototip, gerçek çıktı.</p>
+                    </article>
+                    <article class="card" role="listitem">
+                        <h3 class="card-title">Araştırma Kültürü</h3>
+                        <p class="card-text">Kaynak tarama, deney/deneme, dokümantasyon.</p>
+                    </article>
+                    <article class="card" role="listitem">
+                        <h3 class="card-title">Birlikte Öğrenme</h3>
+                        <p class="card-text">Paylaşım oturumları ve ekip içi mentorluk.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="projeler" class="section section--muted">
+            <div class="container">
+                <div class="section-head">
+                    <h2 class="section-title">Projeler</h2>
+                    <p class="section-kicker">SPARC - 2025</p>
+                </div>
+
+                <div class="project-grid" role="list">
+                    <article class="project" role="listitem">
+                        <h3 class="project-title">Elektrikli Araba</h3>
+                        <p class="project-text">TEKNOFEST 2025 için elektrikli araç prototipi geliştirme.</p>
+                        <div class="tags" aria-label="Etiketler">
+                            <span class="tag">Prototip</span>
+                            <span class="tag">Araştırma</span>
+                        </div>
+                    </article>
+
+                    <article class="project" role="listitem">
+                        <h3 class="project-title">Yapay Zeka ile Akciğer Kanseri Tespiti ve Kimyasal Bileşik Üretimi
+                        </h3>
+                        <p class="project-text">TEKNOFEST 2025 kapsamında görüntü işleme teknikleri kullanılarak
+                            organların ve tümörün belirlenmesi ve uygun kimyasal bileşik üretimi.</p>
+                        <div class="tags" aria-label="Etiketler">
+                            <span class="tag">Ekip</span>
+                            <span class="tag">Deney</span>
+                        </div>
+                    </article>
+
+                    <article class="project" role="listitem">
+                        <h3 class="project-title">2209 Projeleri</h3>
+                        <p class="project-text">Ekip arkadaşlarımızın geliştirdiği 2209 projeleri.</p>
+                        <div class="tags" aria-label="Etiketler">
+                            <span class="tag">Uygulama</span>
+                            <span class="tag">Dokümantasyon</span>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="ekip" class="section">
+            <div class="container">
+                <div class="section-head">
+                    <h2 class="section-title">Ekip</h2>
+                    <p class="section-kicker">SPARC ekibi — birlikte üretiriz.</p>
+                </div>
+
+                <ul class="team" aria-label="Ekip üyeleri" role="list">
+                    <li class="team-item">Ömer Berkay Özyılmaz</li>
+                    <li class="team-item">Önder Polat Gümüş</li>
+                    <li class="team-item">Simge Acer</li>
+                    <li class="team-item">Hakan Taşdemir</li>
+                    <li class="team-item">Fatma Sena Taşcı</li>
+                    <li class="team-item">İpek Yazıcı</li>
+                    <li class="team-item">Elif Hasgül</li>
+                    <li class="team-item">Muhammed Emre Duran</li>
+                    <li class="team-item">Mehmet Salih Arslan</li>
+                    <li class="team-item">Ayşe Sena Bağdat</li>
+                    <li class="team-item">Eylül Şahin</li>
+                    <li class="team-item">Sefa Berkin Çelik</li>
+                    <li class="team-item">Tuana Camgöz</li>
+                    <li class="team-item">Yiğit Kadir Şahin</li>
+                    <li class="team-item">Elif Sıla Borazan</li>
+                    <li class="team-item">İrem Kılınç</li>
+                    <li class="team-item">Kutay Işık</li>
+                    <li class="team-item">Hüsnü Selim Serdar</li>
+                    <li class="team-item">Ayşe Eda Bulanık</li>
+                    <li class="team-item">Rumeysa Zeynep Çengel</li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="iletisim" class="section section--muted">
+            <div class="container">
+                <div class="section-head">
+                    <h2 class="section-title">İletişim</h2>
+                    <p class="section-kicker">Bize ulaşmak için en hızlı yol: sparcstdclub@gmail.com.</p>
+                </div>
+
+                <div class="contact">
+                    <div class="contact-card">
+                        <h3 class="contact-title">Kısa not bırak</h3>
+                        <p class="contact-text">Bu form bir e-posta bağlantısı açar.</p>
+
+                        <form class="contact-form" data-contact-form>
+                            <label class="field">
+                                <span class="field-label">Ad Soyad</span>
+                                <input class="field-input" name="name" autocomplete="name" required />
+                            </label>
+
+                            <label class="field">
+                                <span class="field-label">Konu</span>
+                                <input class="field-input" name="subject" required />
+                            </label>
+
+                            <label class="field">
+                                <span class="field-label">Mesaj</span>
+                                <textarea class="field-input field-input--area" name="message" rows="5"
+                                    required></textarea>
+                            </label>
+
+                            <button class="button button--primary" type="submit">E-posta oluştur</button>
+                        </form>
+                    </div>
+
+                    <aside class="contact-aside" aria-label="SPARC not">
+                        <div class="contact-aside__inner">
+                            <img class="contact-mark" src="./assets/logowthletter.png" alt="SPARC" width="72"
+                                height="72" loading="lazy" />
+                            <p class="contact-quote">“İyi bir proje; iyi bir soruyla başlar.”</p>
+                            <p class="contact-meta">
+                                <span>SPARC</span>
+                                <span aria-hidden="true">•</span>
+                                <span><span data-year></span></span>
+                            </p>
+                        </div>
+                    </aside>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-inner">
+            <p class="footer-text">
+                <strong>SPARC</strong> — Science Project And Research Community
+            </p>
+            <a class="button button--ghost" href="https://www.instagram.com/clubsparc/" target="_blank"
+                rel="noopener noreferrer" aria-label="Instagram: @clubsparc">
+                Instagram @clubsparc
+            </a>
+            <p class="footer-text">© <span data-year></span></p>
+        </div>
+    </footer>
+
+    <script src="./script.js" defer></script>
+</body>
+
+</html>
